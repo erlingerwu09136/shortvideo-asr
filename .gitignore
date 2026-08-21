@@ -26,6 +26,9 @@ probe*.py
 # 模型缓存（coli / sensevoice 约 155MB，运行期自动下载）
 .coli/
 
+# OpenCode 内部状态
+.omo/
+
 # 系统
 .DS_Store
 /tmp/
