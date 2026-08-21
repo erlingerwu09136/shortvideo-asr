@@ -1,0 +1,31 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 环境变量 / 密钥（含旧 siliconflow key，禁止提交）
+.env
+.env.local
+
+# 第三方克隆仓库（仅作可选 HTTP 旁路，不入库）
+third_party/
+
+# 运行期产物
+work/
+*.mp4
+*.wav
+*.log
+transcript_out.txt
+transcript_polish.txt
+verify_result.json
+
+# 临时 / 调试脚本
+probe*.py
+
+# 模型缓存（coli / sensevoice 约 155MB，运行期自动下载）
+.coli/
+
+# 系统
+.DS_Store
+/tmp/
